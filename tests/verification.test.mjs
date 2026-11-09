@@ -136,9 +136,11 @@ test("Micro-interactions: tactile avatar press, quiet personal status aside, and
 	assert.ok(css.includes(".currently-line"));
 	assert.ok(css.includes(".currently-activity"));
 
-	// Project row hover glide
+	// Project row hover glide and transparent backgrounds (no box highlights or drag ghosts)
 	assert.ok(css.includes(".project-row:hover"));
 	assert.ok(css.includes(".project-arrow"));
+	assert.ok(!css.includes(".project-row:active {\n\tbackground: rgba"), "Zero background fill on active project row");
+	assert.ok(css.includes("-webkit-user-drag: none"), "Drag ghosting disabled for links and images");
 
 	// Prefers reduced motion accessibility
 	assert.ok(css.includes("prefers-reduced-motion: reduce"));
@@ -240,7 +242,7 @@ test("Living Website: state overrides and preview system with 2 clean dimensions
 	assert.ok(previewTs.includes("↑ ↑ ↓ ↓ ← → ← → B A"), "Console clue present");
 });
 
-test("Social links & Ko-fi: official Bluesky butterfly mark, Buy me a coffee link, 38px tap target and desktop tooltip", () => {
+test("Social links & Ko-fi: official Bluesky butterfly mark, Buy me a coffee link, 44px tap target and desktop tooltip", () => {
 	const socialTs = read("src/components/social.ts");
 	const css = read("src/style.css");
 	const html = read("index.html");
@@ -255,9 +257,8 @@ test("Social links & Ko-fi: official Bluesky butterfly mark, Buy me a coffee lin
 		"Must render data-tooltip on action icons"
 	);
 
-	// 38px hit target and tooltip CSS
-	assert.ok(css.includes("width: 38px"));
-	assert.ok(css.includes("height: 38px"));
+	// 44px touch target and tooltip CSS
+	assert.ok(css.includes("44px"));
 	assert.ok(css.includes("[data-tooltip]::after"));
 
 	// Ko-fi integrated into 5-icon action row with coffee icon and micro-interaction

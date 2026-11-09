@@ -13,17 +13,15 @@ export function renderProjectList(
 
 			return `
 				<li class="project-item">
-					<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="project-row" aria-label="${project.name}: ${project.description}">
-						<div class="project-left">
-							<span class="project-marker" aria-hidden="true">${identity.svg}</span>
-							<div class="project-details">
+					<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="project-row" draggable="false" aria-label="${project.name}: ${project.description}">
+						<div class="project-header">
+							<div class="project-title-group">
+								<span class="project-marker" aria-hidden="true">${identity.svg}</span>
 								<span class="project-name">${project.name}</span>
-								<p class="project-desc">${project.description}</p>
 							</div>
+							<span class="project-arrow" aria-hidden="true">→</span>
 						</div>
-						<div class="project-right" aria-hidden="true">
-							<span class="project-arrow">→</span>
-						</div>
+						<p class="project-desc">${project.description}</p>
 					</a>
 				</li>
 			`;
@@ -37,7 +35,7 @@ export function renderProjectList(
 				${itemsHtml}
 			</ul>
 			<div class="archive-row">
-				<a href="${archiveUrl}" target="_blank" rel="noopener noreferrer" class="archive-link">
+				<a href="${archiveUrl}" target="_blank" rel="noopener noreferrer" class="archive-link" draggable="false">
 					<span>${archiveLabel}</span>
 				</a>
 			</div>
