@@ -100,6 +100,16 @@ export const siteConfig: SiteConfig = {
   },
   projects: [
     {
+      name: 'Foliotic',
+      description: 'Top-down action roguelike from notebook to Windows 98.',
+      url: 'https://miromaik.itch.io/foliotic',
+    },
+    {
+      name: 'Plinket',
+      description: 'Local botanical discovery and hybridization game.',
+      url: 'https://plinket.mmaik.com',
+    },
+    {
       name: 'Protocol Zero',
       description: 'Digital privacy, security & sovereignty guide.',
       url: 'https://github.com/miromaik/protocolzero',
@@ -110,19 +120,9 @@ export const siteConfig: SiteConfig = {
       url: 'https://github.com/miromaik/heed',
     },
     {
-      name: 'Comparator',
-      description: 'Minecraft toolbox 38+ features.',
-      url: 'https://github.com/miromaik/comparator',
-    },
-    {
       name: 'Zipline',
       description: 'Encrypted file transfer CLI.',
       url: 'https://github.com/miromaik/zipline',
-    },
-    {
-      name: 'Vow',
-      description: 'Workspace auditor and redaction tool.',
-      url: 'https://github.com/miromaik/vow',
     },
   ],
   archiveUrl: 'https://github.com/miromaik?tab=repositories',
