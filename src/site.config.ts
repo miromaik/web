@@ -100,9 +100,9 @@ export const siteConfig: SiteConfig = {
   },
   projects: [
     {
-      name: 'Foliotic',
-      description: 'Top-down action roguelike from notebook to Windows 98.',
-      url: 'https://miromaik.itch.io/foliotic',
+      name: 'Offpage',
+      description: 'Hand-inked action roguelike about a ballpoint doodle fighting photo-cutout nightmares.',
+      url: 'https://offpage.mmaik.com',
     },
     {
       name: 'Plinket',
